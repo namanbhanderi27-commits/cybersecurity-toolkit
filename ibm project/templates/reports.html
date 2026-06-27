@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Security Reports</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="background-animation"></div>
+
+<nav class="navbar">
+
+<div class="logo">
+🛡 Cyber Security Toolkit
+</div>
+
+<ul>
+
+<li><a href="/dashboard">🏠 Dashboard</a></li>
+
+<li><a href="/tools">🛠 Tools</a></li>
+
+<li><a href="/history">📋 History</a></li>
+
+<li><a href="/reports">📊 Reports</a></li>
+
+<li><a href="/about">ℹ About</a></li>
+
+<li><a href="/logout">🚪 Logout</a></li>
+
+</ul>
+
+</nav>
+
+<div class="dashboard">
+
+<h1>📊 Security Reports</h1>
+
+<p>Cyber Security Toolkit Statistics</p>
+
+<div class="cards">
+
+<div class="card">
+
+<h2>🛠</h2>
+
+<h3>Total Tools</h3>
+
+<h1>{{ report.total_tools }}</h1>
+
+</div>
+
+<div class="card">
+
+<h2>🔐</h2>
+
+<h3>Password Tools</h3>
+
+<h1>{{ report.password_tools }}</h1>
+
+</div>
+
+<div class="card">
+
+<h2>🌐</h2>
+
+<h3>Network Tools</h3>
+
+<h1>{{ report.network_tools }}</h1>
+
+</div>
+
+<div class="card">
+
+<h2>📁</h2>
+
+<h3>Hash Tools</h3>
+
+<h1>{{ report.hash_tools }}</h1>
+
+</div>
+
+</div>
+
+<br><br>
+
+<div class="container">
+
+<h2>Project Information</h2>
+
+<table style="width:100%;color:white;border-collapse:collapse;">
+
+<tr>
+
+<th style="padding:15px;">Feature</th>
+
+<th style="padding:15px;">Status</th>
+
+</tr>
+
+<tr>
+
+<td>Password Checker</td>
+
+<td style="color:lime;">✔ Active</td>
+
+</tr>
+
+<tr>
+
+<td>Password Generator</td>
+
+<td style="color:lime;">✔ Active</td>
+
+</tr>
+
+<tr>
+
+<td>URL Scanner</td>
+
+<td style="color:lime;">✔ Active</td>
+
+</tr>
+
+<tr>
+
+<td>IP Lookup</td>
+
+<td style="color:lime;">✔ Active</td>
+
+</tr>
+
+<tr>
+
+<td>File Hash Checker</td>
+
+<td style="color:lime;">✔ Active</td>
+
+</tr>
+
+<tr>
+
+<td>Port Scanner</td>
+
+<td style="color:lime;">✔ Active</td>
+
+</tr>
+
+</table>
+
+</div>
+
+<br>
+
+<div class="container">
+
+<h2>Developer</h2>
+
+<p>Name : Naman Bhanderi</p>
+
+<p>Project : Cyber Security Toolkit</p>
+
+<p>Technology : Python • Flask • HTML • CSS • JavaScript</p>
+
+</div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+<script src="{{ url_for('static', filename='matrix.js') }}"></script>
+
+</body>
+</html>
